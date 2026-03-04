@@ -1,0 +1,84 @@
+// All the content and static data for the portfolio is stored here, so it can be easily imported and used in the components.
+
+export const nav_Links: NavLinks[] = [
+  {
+    label: "Om mig", href: "#om mig"
+  },
+  {
+    label: "Skills", href: "#Färdigheter"
+  },
+  {
+    label: "Projekt", href: "#projekt"
+  },
+  {
+    label: "Kontakt", href: "#kontakt"
+  }
+];
+
+export const typewither_words: string[] = [
+  "Frontend-elev",
+  "Nybörjare",
+    "Problem-solver",
+    " Byggare",
+    " Man lär sig något nytt varje dag",
+];
+
+export const slidigshow_items: string[] = [
+    "HTML 5",
+    "CSS 3",
+    "Sass",
+    "JavaScript",
+    "TypeScript",
+    "Responsive design",
+    "Git och GitHub",
+    "Figma",
+    "vscode",
+    "Agilt arbetssätt",
+];
+
+export const  stats: StatsItem[] = [
+   { num: "7+", label: "månader av intensivt lärande" },
+    { num: " ∞", label: " av youtube videor" }
+];
+
+export const skills: SkillItem[] = [
+    { name: "HTML 5", procent: "55" },
+    { name: "CSS 3", procent: "45" },
+    { name: "TypeScript", procent: "50" },
+    { name: "Git och GitHub", procent: "42" },
+    { name: "Responsive design", procent: "75" },
+    { name: "Backens", procent: "20" },
+    { name: "Agilt arbetssätt", procent: "70" },
+];
+
+export const projects: ProjectItem[] = [
+    {
+        chips: [    
+       {label: "html"},
+      { label: "css"},
+      {  label: "javascript"},
+        ],
+        titel: "....1",
+        description: "......upp mina projekt och färdigheter. Byggd med HTML, CSS och JavaScript.",
+        link: "#"
+    },
+    {
+        chips: [   
+       {label: "html"},
+      { label: "css"},
+      {  label: "javascript",}
+        ],
+        titel: "....2",
+        description: "......upp mina projekt och färdigheter. Byggd med HTML, CSS och JavaScript.",
+        link: "#"
+    },
+    {  chips: [    
+       {label: "html"},
+      { label: "css"},
+      {  label: "javascript"},
+        ],
+        titel: "....3",
+        description: "......upp mina projekt och färdigheter. Byggd med HTML, CSS och JavaScript.",
+        link: "#"
+    },
+];
