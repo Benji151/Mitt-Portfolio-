@@ -1,6 +1,8 @@
 // All the content and static data for the portfolio is stored here, so it can be easily imported and used in the components.
+import type { NavLink,StatsItem,ProjectItem,SkillItem } from "../types/interface";
 
-export const nav_Links: NavLinks[] = [
+
+export const NAV_LINKS: NavLink[] = [
   {
     label: "Om mig", href: "#om mig"
   },
@@ -15,7 +17,7 @@ export const nav_Links: NavLinks[] = [
   }
 ];
 
-export const typewither_words: string[] = [
+export const TYPEWRITHER_WORDS: string[] = [
   "Frontend-elev",
   "Nybörjare",
     "Problem-solver",
@@ -23,7 +25,7 @@ export const typewither_words: string[] = [
     " Man lär sig något nytt varje dag",
 ];
 
-export const slidigshow_items: string[] = [
+export const SLINFINGSHOW_ITEMS: string[] = [
     "HTML 5",
     "CSS 3",
     "Sass",
@@ -36,22 +38,22 @@ export const slidigshow_items: string[] = [
     "Agilt arbetssätt",
 ];
 
-export const  stats: StatsItem[] = [
+export const  STATS: StatsItem[] = [
    { num: "7+", label: "månader av intensivt lärande" },
     { num: " ∞", label: " av youtube videor" }
 ];
 
-export const skills: SkillItem[] = [
-    { name: "HTML 5", procent: "55" },
-    { name: "CSS 3", procent: "45" },
-    { name: "TypeScript", procent: "50" },
-    { name: "Git och GitHub", procent: "42" },
-    { name: "Responsive design", procent: "75" },
-    { name: "Backens", procent: "20" },
-    { name: "Agilt arbetssätt", procent: "70" },
+export const SKILLS: SkillItem[] = [
+    { name: "HTML 5", procent: 55 },
+    { name: "CSS 3", procent: 45 },
+    { name: "TypeScript", procent: 50 },
+    { name: "Git och GitHub", procent: 42 },
+    { name: "Responsive design", procent: 75 },
+    { name: "Backens", procent: 20 },
+    { name: "Agilt arbetssätt", procent: 70 },
 ];
 
-export const projects: ProjectItem[] = [
+export const PROJECTS: ProjectItem[] = [
     {
         chips: [    
        {label: "html"},
