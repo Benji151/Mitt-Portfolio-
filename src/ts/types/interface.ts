@@ -2,7 +2,7 @@
 export type NavLink = {
     label:string;
     href: string;
-    isPrimery?: boolean
+    isPrimary?: boolean
 }
 
 export type  SkillItem ={
@@ -10,13 +10,13 @@ export type  SkillItem ={
     procent: number;
     
 }
-export type chip ={
+export type Chip ={
     label:string;
    
 }
 
 export type  ProjectItem ={
-    chips:chip[];
+    chips:Chip[];
     titel:string;
      description:string;
     link: string;
