@@ -16,6 +16,9 @@ export const setAttributes = (element: HTMLElement, attrs: Record<string, string
     }
 };
 
-export const appendChildren = (parent: HTMLElement, ...children: HTMLElement[]) => {
-    children.forEach(child => parent.appendChild(child));
+export const appendChildren = (parent: HTMLElement, children: HTMLElement[]) => {
+    for (const child of children){
+        parent.appendChild(child);
+    }
+    
 };
