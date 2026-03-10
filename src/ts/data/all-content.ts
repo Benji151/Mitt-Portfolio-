@@ -17,7 +17,7 @@ export const NAV_LINKS: NavLink[] = [
   }
 ];
 
-export const TYPEWRITHER_WORDS: string[] = [
+export const TYPEWRITER_WORDS: string[] = [
   "Frontend-elev",
   "Nybörjare",
     "Problem-solver",
@@ -25,7 +25,7 @@ export const TYPEWRITHER_WORDS: string[] = [
     " Man lär sig något nytt varje dag",
 ];
 
-export const SLINFINGSHOW_ITEMS: string[] = [
+export const SLIDINGSHOW_ITEMS: string[] = [
     "HTML 5",
     "CSS 3",
     "Sass",

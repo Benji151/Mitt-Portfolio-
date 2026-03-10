@@ -1,7 +1,7 @@
 import type { NavLink } from "../types/interface";
-import  {createElement,setAttributes,appendChildren} from "../utils/dom";
+import  {createElement,} from "../utils/dom";
 
-export const renderNav = (links:  NavLink []): void => {
+export const buildNav = (links:  NavLink []): void => {
     const navUl = document.getElementById("nav-links") as HTMLUListElement;
     links.forEach(link => {
         navUl.appendChild(createNavLink(link));
