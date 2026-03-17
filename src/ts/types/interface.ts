@@ -26,3 +26,9 @@ export type  ProjectItem ={
     num:string;
     label: string;
   }
+
+  export type AboutMeItem ={
+    num: string;
+    titel:string;
+    description : string 
+  }

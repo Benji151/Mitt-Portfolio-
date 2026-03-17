@@ -1,5 +1,5 @@
 // All the content and static data for the portfolio is stored here, so it can be easily imported and used in the components.
-import type { NavLink,StatsItem,ProjectItem,SkillItem } from "../types/interface";
+import type { NavLink,StatsItem,ProjectItem,SkillItem, AboutMeItem } from "../types/interface";
 
 
 export const NAV_LINKS: NavLink[] = [
@@ -83,4 +83,29 @@ export const PROJECTS: ProjectItem[] = [
         description: "......upp mina projekt och färdigheter. Byggd med HTML, CSS och JavaScript.",
         link: "#"
     },
-];
+    ];
+
+
+    export const ABOUT: AboutMeItem[] = [
+      {
+        num : "01",
+        titel: "DRIVEN",
+        description: "Jag är en driven person....",
+      },
+         {
+        num : "02",
+        titel: "DRIVEN",
+        description: "Jag är en driven person....",
+      },
+
+         {
+        num : "03",
+        titel: "DRIVEN",
+        description: "Jag är en driven person....",
+      },
+          {
+        num : "04",
+        titel: "DRIVEN",
+        description: "Jag är en driven person....",
+      },
+    ];
