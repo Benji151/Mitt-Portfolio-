@@ -6,6 +6,7 @@ import {buildHero} from "./ts/components/hero";
 import { buildSlidingShow } from "./ts/components/slideshow";
 import { buildSkills } from "./ts/components/skills";
 import { buildAbout } from "./ts/components/about";
+import { buildFooter } from "./ts/components/footer";
 
 const mainFunction = () =>{
 
@@ -14,6 +15,7 @@ const mainFunction = () =>{
     buildSlidingShow(SLIDINGSHOW_ITEMS)
     buildSkills(SKILLS)
     buildAbout(ABOUT)
+    buildFooter()
 
     
 
