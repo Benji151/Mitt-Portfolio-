@@ -1,5 +1,5 @@
 // All the content and static data for the portfolio is stored here, so it can be easily imported and used in the components.
-import type { NavLink,StatsItem,ProjectItem,SkillItem, AboutMeItem } from "../types/interface";
+import type { NavLink,StatsItem,ProjectItem,SkillItem, AboutMeItem,ContactItem } from "../types/interface";
 
 
 export const NAV_LINKS: NavLink[] = [
@@ -109,3 +109,11 @@ export const PROJECTS: ProjectItem[] = [
         description: "Jag är en driven person....",
       },
     ];
+
+    export const CONTACT: ContactItem = {
+    email: "benjipalmroth@gmail.com",
+    socialIcons: [
+        { label: "LinkedIn", href: "https://www.linkedin.com/in/benjamin-palmroth-9058a23a1/" },
+        { label: "GitHub",   href: "https://github.com/Benji151" },
+    ]
+}

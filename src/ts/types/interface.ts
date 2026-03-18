@@ -32,3 +32,14 @@ export type  ProjectItem ={
     titel:string;
     description : string 
   }
+
+
+
+  export type SocialLink = {
+    label: string;
+    href: string;
+}
+  export type ContactItem = {
+    email: string;
+    socialIcons: SocialLink[];
+}
