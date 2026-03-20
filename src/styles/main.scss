@@ -1,14 +1,6 @@
 //@use 'base/animations';
 //@use 'base/reset';
-@use 'base/variabeles';
+@use 'base/variabeles' as *;
 
-//@use 'components/about';
-//@use 'components/contact';
-//@use 'components/footer';
-//@use 'components/header';
-//@use 'components/home';
-//@use 'components/projects';
-//@use 'components/skills';
-
-//@use 'utils/cursor';
-//@use 'utils/reveal'; 
+@use 'components/hero' as *;
+@use 'components/nav' as *;
