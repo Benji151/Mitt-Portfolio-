@@ -1,0 +1,146 @@
+
+// variables
+
+// -------BRAKPOINTS ----------
+// sm = mobil
+// md = surfplatta 
+// lg = laptop / desktop
+// xl = big schreean 
+//-------------------------------
+$bp-sm: 480px;
+$bp-md: 768px;
+$bp-sm: 1024px;
+$bp-sm: 1280px;
+//---------------------------------
+
+//-------COLORS---------------------
+// primiry accent 
+$blue-color:  #2563eb;
+$blue-dark-color: rgb(20, 20, 192); 
+$blue-darker-color: #1e40af;
+$blue-light-color:  #dbeafe;
+$blue-muted-color:  #93c5fd;
+
+// BACKGRUND
+$bg-page-color:#f8f9fa; 
+$bg-section-color: white; 
+$bg-card-color:white ; 
+
+// DARK HERO,FOOTER
+$dark-hero-color: rgb(37, 37, 37);
+$dark-hero-color: #171616;;
+$dark-hero-color: #1d1b1b;
+
+// TEXT
+$text-primery-color: black ; // Heading 
+$text-secundery-color:  #404a5b; // text
+$text-body-color:   #6b7280 ;  // labels/text
+$text-muted-color: #9ca3af ;// placeholder
+
+// BORDERS
+$border-light-color:white;
+$border-standard-color: #d9dce1;
+$border-strong-color: #c0c6ce;
+
+// STATUS
+$green:    #21c45d;
+$green-light:   #bbf8d1;
+$red:    #d94835;
+$red-light:    #fdcbcb;
+$orange:     #f59e0b;
+$orange-light:  #f9e4bf;
+
+
+//------------TYPOGRAFY---------------
+
+//Fonst-wight
+$fw-light: 300;
+$fw-regular: 400;
+$fw-medium: 500;
+$fw-semibold: 600;
+$fw-bold: 700;
+
+// TEXT SIZE
+$text-xs: 0,6rem; 
+$text-s: 0,75rem; 
+$text-base: 0,85rem; // text mob
+$text-md: 1rem; // text desktop
+
+$text-L: 1,12rem; 
+$text-xl: 1,25rem;  //titels 
+$text-2xl: 1,5rem; //titels sm
+$text-3xl: 1,875rem; //titels md
+$text-4xl: 2,25rem; //titels lg
+
+$text-hero-sub:3rem; 
+$text-hero-m:3,75; // hero md
+$text-hero-l:5rem; // hero lg
+$text-xl: 6,5rem; // hero xl
+
+// SPACING TEXT
+$spacing-t-tight:-0.02em;
+$spacing-t-normal:0em;
+$spacing-t-wide:0.05em;
+$spacing-t-wider:1em;
+
+
+//-------------SPACING---------
+// standard 4px = 0,25rem
+
+$space-1: 0.25rem; // 4px
+$space-2: 0.5rem; // 8px
+$space-3: 0.75rem; // 12px
+$space-4: 1rem;    // 16px
+$space-5: 1.25rem;// 20px
+$space-6: 1.5rem;// 24px
+$space-7: 2rem;// 32px
+
+ // section padding on device
+ $section-pad-sm: 3rem 1,25rem; // mob
+  $section-pad-md: 4rem 2rem; // ipad
+   $section-pad-lg: 5rem 2.5rem; // laptop
+    $section-pad-xl: 6rem 4rem; // big screan 
+
+// nav
+$nav-height-sm: 56px;
+$nav-height: 64;
+
+
+// ---------BORDER RADIUS-----------
+$radius-xs: 4px;
+$radius-sm: 8px;
+$radius-md: 16px;
+$radius-lg: 24px;
+$radius-circel: 50%;
+
+// ----------KNAPPAR-----------
+
+//primery - white and dark bg
+$btn-primary-bg: $bg-section;
+$btn-primary-color: $blue-dark;
+$btn-primary-bg-hover: $blue-darker;
+
+// secundery - outline white
+$btn-secondary-bg: transparent;
+$btn-secondary-color: white;
+$btn-secondary-border: rgba(#ffffff, 0.4);
+$btn-secondary-bg-hover: rgba(#ffffff, 0.08);
+
+//accent - blue - light sections 
+$btn-accent-bg: $blue;
+$btn-accent-color: white;
+$btn-accent-bg: $blue-dark;
+
+// ghost - outline dark 
+$btn-ghost-bg:transparent;
+$btn-ghost-color:$text-primery-color;
+$btn-ghost-border:$border-strong;
+$btn-ghost-bg-hover:$text-primery-color;
+$btn-ghost-color-hover:transparent;
+$btn-ghost-color-hover:white;
+
+//btn padding
+$btn-pad-sm: 6px 16px;
+$btn-pad-md: 10px 24px;
+$btn-pad-lg: 13px 32px;
+
