@@ -1,0 +1,11 @@
+@use '../base/variabeles';
+@use  '../base/mixins';
+
+
+#nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: $nav-height-sm;
+    background-color: $bg-page-color;
+}

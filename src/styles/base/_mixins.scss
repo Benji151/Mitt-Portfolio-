@@ -1,0 +1,52 @@
+@use "./variabeles" ;
+
+// mixins
+// -------BRAKPOINTS ----------
+// sm = 480px  mobil
+// md = 788 px surfplatta 
+// lg =  1024px laptop / desktop
+// xl =  1280 px  large screen
+
+//-----MEDA QUERIES---------
+@mixin sm {
+  @media  (min-width: #{$bp-sm})
+   { @content;}
+}
+@mixin md {
+  @media  (min-width: #{$bp-md})
+   { @content;}
+}
+ 
+@mixin lg {
+  @media  (min-width: #{$bp-lg})
+   { @content;}
+}
+ @mixin xl {
+  @media  (min-width: #{$bp-xl})
+   { @content;}
+}
+ 
+ //-------PADDING-------
+ @mixin section-padding{
+    padding: $section-pad-sm ;
+    @include md{padding: $section-pad-sm;}
+     @include lg{padding: $section-pad-lg;}
+      @include xl{padding: $section-pad-xl;}
+ }
+
+ //-------- TEXT FLUID-------
+ @mixin fuild-text($text-base,$text-md){
+    font-size: $text-base;
+    @include lg{
+        font-size: $text-base;
+    }
+ };
+
+ //------BUTTONS----------
+ @mixin btn-base(){
+   display: inline-flex;
+   align-items: center;
+   border-radius: $btn-radius;
+   font-weight: $fw-semibold;
+   
+ }

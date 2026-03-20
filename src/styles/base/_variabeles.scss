@@ -2,10 +2,10 @@
 // variables
 
 // -------BRAKPOINTS ----------
-// sm = mobil
-// md = surfplatta 
-// lg = laptop / desktop
-// xl = big schreean 
+// sm = 480px  mobil
+// md = 788 px surfplatta 
+// lg =  1024px laptop / desktop
+// xl =  1280 px large screen
 //-------------------------------
 $bp-sm: 480px;
 $bp-md: 768px;
@@ -116,9 +116,9 @@ $radius-circel: 50%;
 // ----------KNAPPAR-----------
 
 //primery - white and dark bg
-$btn-primary-bg: $bg-section;
-$btn-primary-color: $blue-dark;
-$btn-primary-bg-hover: $blue-darker;
+$btn-primary-bg: $bg-section-color;
+$btn-primary-color: $blue-dark-color;
+$btn-primary-bg-hover: $blue-darker-color;
 
 // secundery - outline white
 $btn-secondary-bg: transparent;
@@ -127,14 +127,14 @@ $btn-secondary-border: rgba(#ffffff, 0.4);
 $btn-secondary-bg-hover: rgba(#ffffff, 0.08);
 
 //accent - blue - light sections 
-$btn-accent-bg: $blue;
+$btn-accent-bg: $blue-color;
 $btn-accent-color: white;
-$btn-accent-bg: $blue-dark;
+$btn-accent-bg: $blue-dark-color;
 
 // ghost - outline dark 
 $btn-ghost-bg:transparent;
 $btn-ghost-color:$text-primery-color;
-$btn-ghost-border:$border-strong;
+$btn-ghost-border:$border-strong-color;
 $btn-ghost-bg-hover:$text-primery-color;
 $btn-ghost-color-hover:transparent;
 $btn-ghost-color-hover:white;
@@ -157,7 +157,7 @@ $shadow-sm: 0 1px 3px rgba(0,0,0,0.08);
 $shadow-md: 0 4px 16px rgba(0,0,0,0.08);
 $shadow-lg: 0 8px 24px rgba(0,0,0,0.1);
 $shadow-xl:  0 16px 40px rgba(0,0,0,0.12);
-$shadow-blue: 0 8px 24px rgba($blue, 0.2);
+$shadow-blue: 0 8px 24px rgba($blue-color, 0.2);
  
 ////------ TRANSISTIONS ---------
 $transition-fast: all 0.15s ease;
