@@ -20,7 +20,7 @@ export const buildSkills = (skills:SkillItem[])=>{
                       const track = createElement ("div", "bar-track");
                       const fill = createElement ("div", "bar-fill");
 
-                      fill.dataset.width = String(procent);
+                      fill.style.setProperty('--bar-width', `${procent}%`);
 
                      appendChildren(nameRow, [title, antalProcent]);
         track.appendChild(fill);
@@ -28,4 +28,5 @@ export const buildSkills = (skills:SkillItem[])=>{
         row.appendChild(info);
         list.appendChild(row);
     }
+
 };
