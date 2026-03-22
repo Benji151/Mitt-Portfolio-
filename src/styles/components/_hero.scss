@@ -19,7 +19,10 @@
         opacity: 0.30;
          background: url('https://images.unsplash.com/photo-1544636331-e26879cd4d9b?w=1400&q=70') 
          center / cover no-repeat;
+         animation: heroZoom 10s ease-in-out infinite alternate; 
+
     }
+
       &::after{
         content: "";
         position: absolute;
@@ -95,6 +98,24 @@
         @include md {
             font-size: $text-2xl;
         }
+        &::after{
+          content:"|";
+          color: $blue-color;
+          animation: blinkTw 0.8s infinite;
+        }
     }
-
+  
+    @keyframes heroZoom{
+    from{ transform: scale(1);}
+    to{transform: scale(1.07);}
+  }
+  @keyframes statusPulse{
+    0%, 100% { opacity: 1; }
+    50% { opacity: 0.4; }
 }
+@keyframes blinkTw{
+    0%, 100% { opacity: 1; }
+    50% { opacity: 0; }
+}
+  }
+
