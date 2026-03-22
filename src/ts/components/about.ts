@@ -2,13 +2,15 @@ import type { AboutMeItem } from "../types/interface";
 import { appendChildren, createElement } from "../utils/dom";
 
 export const buildAbout = (items: AboutMeItem[]) =>{
-    const section = document.getElementById("about")as HTMLEmbedElement;
-    const header = createElement ("div","about-header");
-      const name = createElement ("div","about-name");
+   const section = document.getElementById("about") as HTMLElement;
+    const header = createElement ("div","about-header","Om mig");
+      const name = createElement ("div","about-name","Benjamin Palmroth");
+      const divider = createElement ("div","about-divider");
+      const bio = createElement ("p","about-bio", " jag är 23 år och började plugga för att utmana mig själv och lära mig nya saker. På fritiden meckar jag på bilar och är stort bilintresserad — det är också därför jag drömmer om att en dag jobba med digitala upplevelser för premium-bilmärken.")
         const right = createElement ("div","about-right");
-          const role = createElement ("div","about-role");
+          const role = createElement ("div","about-role","Student — söker LIA / praktik");
           appendChildren(right,[role])
-          appendChildren(header,[name,right])
+          appendChildren(header,[name,right,divider,bio])
 
           const timeLine = createElement ("div","timeline");
 
@@ -28,7 +30,4 @@ export const buildAbout = (items: AboutMeItem[]) =>{
       }
  
       appendChildren(section,[header,timeLine]);
-
-      
-          
 };
