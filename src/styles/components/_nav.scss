@@ -1,19 +1,41 @@
-@use '../base/variabeles'as *;
+@use '../base/variables' as *;
 @use  '../base/mixins'as *;
+@use '../base/reset'as *;
 
 
 #nav{
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
+    @include felx-between;
     height: $nav-height;
-    background-color: $bg-page-color;
-    border: $border-standard-color;
-    border-bottom: 1px solid color black;
+    background-color: var( --color-bg-section);
     position: sticky;
+    border-bottom: 1px solid var(--color-border);
+    top: 0;
     z-index: $z-nav;
-    transition: background-color 0.3s ease, border-color 0,3 ease;
+    transition: background-color 0.3s ease, border-color 0.3s ease; 
     padding: 0 $space-7;
+    backdrop-filter: blur(10px);
 
 }
-  
+
+.Nav-logo{
+    display: flex;
+    flex-direction: column;
+}
+
+.nav-links{
+    display: flex;
+    gap: $space-7;
+    list-style: none;
+
+         li a{
+            font-size: $text-base;
+            font-weight: $fw-regular;
+            color: var(--color-text-muted);
+            transition: color 0.2s ease;
+            &:hover{
+                color: var(--color-text);
+            }
+             &.nav-cta { color: var(--color-accent); font-weight: $fw-medium; }
+         }
+}
+ 

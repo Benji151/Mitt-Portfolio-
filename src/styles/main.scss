@@ -1,6 +1,7 @@
 //@use 'base/animations';
 //@use 'base/reset';
-@use 'base/variabeles' as *;
+  @use './base/variables' as *;
 
 @use 'components/hero' as *;
 @use 'components/nav' as *;
+@use 'components/footer' as *;

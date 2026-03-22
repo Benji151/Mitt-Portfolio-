@@ -1,0 +1,39 @@
+
+@use '../base/variables' as *;
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=DM+Mono:wght@400;500&display=swap');
+
+:root{
+
+// bg
+    --color-bg:#{$bg-page-color};
+    --color-bg-section:#{$bg-section-color};
+   --color-bg-card: #{$bg-card-color};
+
+   //footer and hero
+     --color-hero-bg:  #0a0a0a;
+  --color-footer-bg:  #{$bg-dark-color};
+
+// text
+ --color-text:  #{$text-primary-color};
+  --color-text-body: #{$text-secondary-color};
+  --color-text-muted: #{$text-body-color};
+  --color-text-hint: #{$text-muted-color};
+ // Accent
+ --color-accent: #{$blue-color};
+  --color-accent-dark: #{$blue-dark-color};
+  --color-accent-light:#{$blue-light-color};
+  //border
+  --color-border: #{$border-standard-color};
+  --color-border-light: #{$border-light-color};
+  --color-border-strong: #{$border-strong-color};
+ 
+  // Status
+  --color-green: #{$green};
+  --color-green-light: #{$green-light};
+  --color-red:  #{$red};
+    // Shadows
+  --shadow-sm: #{$shadow-sm};
+  --shadow-md:  #{$shadow-md};
+  --shadow-lg: #{$shadow-lg};
+  --shadow-xl: #{$shadow-xl};
+}

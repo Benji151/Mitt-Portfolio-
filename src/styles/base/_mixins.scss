@@ -1,9 +1,9 @@
-@use "./variabeles" ;
+@use '../base/variables' as *;
 
 // mixins
 // -------BRAKPOINTS ----------
 // sm = 480px  mobil
-// md = 788 px surfplatta 
+// md = 768 px surfplatta 
 // lg =  1024px laptop / desktop
 // xl =  1280 px  large screen
 
@@ -25,22 +25,38 @@
   @media  (min-width: #{$bp-xl})
    { @content;}
 }
+// reverse
+@mixin max-sm {
+  @media (max-width: #{$bp-sm - 1px})
+   {  @content; }
+}
+
+@mixin max-md {
+  @media (max-width: #{$bp-md - 1px}) 
+  {  @content;  }
+}
+
+@mixin max-lg {
+  @media (max-width: #{$bp-lg - 1px})
+   {  @content; }
+}
+
  
  //-------PADDING-------
  @mixin section-padding{
     padding: $section-pad-sm ;
-    @include md{padding: $section-pad-sm;}
+    @include md{padding: $section-pad-md;}
      @include lg{padding: $section-pad-lg;}
       @include xl{padding: $section-pad-xl;}
  }
 
  //-------- TEXT FLUID-------
- @mixin fuild-text($text-base,$text-md){
+ @mixin fluid-text($text-base,$text-md){
     font-size: $text-base;
     @include lg{
         font-size: $text-md;
     }
- };
+ }
 
  //------BUTTONS----------
  
@@ -71,7 +87,7 @@
    }
 
  // Primary — white bg, dark text
- @mixin btn-primery($size:md){
+ @mixin btn-primary($size:md){
    @include btn-base($size);
    background-color: $btn-primary-bg;
    color: $btn-primary-color;
