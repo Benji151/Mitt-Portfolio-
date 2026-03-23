@@ -60,9 +60,10 @@ export const PROJECTS: ProjectItem[] = [
       { label: "css"},
       {  label: "javascript"},
         ],
-        titel: "....1",
+        titel: "PROJECT 1",
         description: "......upp mina projekt och färdigheter. Byggd med HTML, CSS och JavaScript.",
-        link: "#"
+        link: "#",
+        imgage:"",
     },
     {
         chips: [   
@@ -70,18 +71,20 @@ export const PROJECTS: ProjectItem[] = [
       { label: "css"},
       {  label: "javascript",}
         ],
-        titel: "....2",
+        titel: "PROJECT 2",
         description: "......upp mina projekt och färdigheter. Byggd med HTML, CSS och JavaScript.",
-        link: "#"
+        link: "#",
+        imgage:"" ,
     },
     {  chips: [    
        {label: "html"},
       { label: "css"},
       {  label: "javascript"},
         ],
-        titel: "....3",
+        titel: "PROJECT 3",
         description: "......upp mina projekt och färdigheter. Byggd med HTML, CSS och JavaScript.",
-        link: "#"
+        link: "#",
+        imgage: "" ,
     },
     ];
 

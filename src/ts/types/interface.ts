@@ -20,6 +20,7 @@ export type  ProjectItem ={
     titel:string;
      description:string;
     link: string;
+    imgage:string;
 }
 
   export type StatsItem ={

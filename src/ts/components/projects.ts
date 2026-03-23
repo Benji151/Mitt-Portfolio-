@@ -8,8 +8,13 @@ import { appendChildren, createElement } from "../utils/dom"
 
     for( const project of projects){
         const card = createElement ("div","project-card");
-        const body = createElement ("div","project-body");
+        const img = createElement ("div","project-img");
+        const projectImg = createElement ("img","project-img-photo") as HTMLImageElement;
+        projectImg.src = project.imgage;
+        projectImg.alt = project.titel
+        img.appendChild(projectImg)
 
+        const body = createElement ("div","project-body");
         const tagg = createElement ("div","project-tag");
         for(const chip of project.chips){
             const taggEl = createElement("span","chip",chip.label);
@@ -22,7 +27,7 @@ import { appendChildren, createElement } from "../utils/dom"
         (link as HTMLAnchorElement).href = project.link;
 
         appendChildren(body,[tagg,titel,description,link]);
-        card.appendChild(body);
+        appendChildren(card,[img,body]);
 grid.appendChild(card);   
     }
  };
