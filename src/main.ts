@@ -21,9 +21,6 @@ const mainFunction = () =>{
     buildContact(CONTACT)
     buildFooter()
 
-    
-
-
 };
 
 mainFunction()
