@@ -19,7 +19,7 @@ const mainFunction = () =>{
     buildAbout(ABOUT)
     buildProjects(PROJECTS)
     buildContact(CONTACT)
-    buildFooter()
+    buildFooter( )
 
 };
 

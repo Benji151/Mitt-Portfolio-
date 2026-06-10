@@ -20,27 +20,27 @@ $bp-xl: 1280px;
  
 // Primary accent
 $blue-color:        #2563eb;
-$blue-dark-color:   rgb(20, 20, 192);
+$blue-dark-color:   #1d4ed8;
 $blue-darker-color: #1e40af;
-$blue-light-color:  #dbeafe;
+$blue-light-color:  #eff6ff;
 $blue-muted-color:  #93c5fd;
  
 // Background
-$bg-page-color:    #f8f9fa;
-$bg-section-color: white;
-$bg-card-color:    white;
-$bg-dark-color:    #1d1b1b;
+$bg-page-color:    #d4e5f7;
+$bg-section-color: #ffffff;
+$bg-card-color:    #ffffff;
+$bg-dark-color:    #0f172a;
  
 // Text
-$text-primary-color:   black;       // headings
-$text-secondary-color: #404a5b;     // body text
-$text-body-color:      #6b7280;     // labels / small text
-$text-muted-color:     #9ca3af;     // placeholder
+$text-primary-color:   #0f172a;   // rubriker
+$text-secondary-color: #1e293b;   // brödtext
+$text-body-color:      #272d36;   // labels / small text
+$text-muted-color:     #94a3b8;     // placeholder
  
 // Borders
-$border-light-color:    white;
-$border-standard-color: #d9dce1;
-$border-strong-color:   #c0c6ce;
+$border-light-color:    #f1f5f9;
+$border-standard-color: #cfd5dd;
+$border-strong-color:   #404247;
  
 // Status
 $green:        #21c45d;
@@ -81,7 +81,7 @@ $text-hero-xl: 6.5rem;
 $spacing-t-tight:  -0.02em;
 $spacing-t-normal:  0em;
 $spacing-t-wide:    0.05em;
-$spacing-t-wider:   1em;
+$spacing-t-wider:   0.08em;
  
  
 // -------SPACING---------
@@ -124,7 +124,8 @@ $btn-primary-bg-hover: $blue-darker-color;
 // Secondary — outline white
 $btn-secondary-bg:       transparent;
 $btn-secondary-color:    white;
-$btn-secondary-border:   rgba(#ffffff, 0.4);
+$btn-secondary-dark:     rgba(23, 67, 179, 0.8);
+$btn-secondary-border:   rgba(#2e4257, 0.4);
 $btn-secondary-bg-hover: rgba(#ffffff, 0.08);
  
 // Accent — blue, light sections
@@ -149,13 +150,14 @@ $btn-font-size-md:  $text-base;
 $btn-font-size-lg:  $text-md;
 $btn-font-weight:   $fw-bold;
 $btn-font-spacing:  $spacing-t-wider;
-$btn-radius:        100px;
+$btn-radius:        18px;
+
  
  
 // -------SHADOWS-----------
 $shadow-sm:   0 1px 3px rgba(0,0,0,0.08);
-$shadow-md:   0 4px 16px rgba(0,0,0,0.08);
-$shadow-lg:   0 8px 24px rgba(0,0,0,0.1);
+$shadow-md: 0 8px 30px rgba(0,0,0,.12);
+$shadow-lg: 0 15px 40px rgba(0,0,0,.18);
 $shadow-xl:   0 16px 40px rgba(0,0,0,0.12);
 $shadow-blue: 0 8px 24px rgba($blue-color, 0.2);
  

@@ -17,7 +17,7 @@
         position: absolute;
         inset: 0;
         opacity: 0.30;
-         background: url('https://images.unsplash.com/photo-1544636331-e26879cd4d9b?w=1400&q=70') 
+         background: url('../assets/adi-goldstein-EUsVwEOsblE-unsplash.jpg') 
          center / cover no-repeat;
          animation: heroZoom 10s ease-in-out infinite alternate; 
 
@@ -92,7 +92,7 @@
     .typewriter-line{
         font-size: $text-xl;
         font-weight: $fw-light;
-        color: $border-strong-color;
+        color: $border-standard-color;
         display: block;
         min-height: 2rem ;
         @include md {

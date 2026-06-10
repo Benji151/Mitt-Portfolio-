@@ -1,0 +1,100 @@
+@use '../base/variables' as *;
+@use  '../base/mixins'as *;
+@use '../base/reset'as *;
+
+#contact-sektion {
+  @include section-padding;
+  background-color: var(--color-bg);
+}
+
+.contact-inner {
+  max-width: $max-width;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: $space-1;
+}
+
+
+.contact-line-text {
+  @include line;
+}
+
+.contact-heading {
+  @include secktion-title;
+}
+
+.contact-email-container {
+  display: flex;
+  flex-direction: column;
+  gap: $space-2;
+  
+}
+
+.contact-email-label {
+ font-size: $text-sm;
+  font-weight: $fw-semibold;
+  color: $text-body-color;
+  text-transform: uppercase;
+  letter-spacing: $spacing-t-wide;
+  border-bottom: 2px solid $blue-color;
+  padding-bottom: $space-1;
+  width: fit-content;
+  
+}
+
+.contact-email-line {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: $space-4;
+}
+
+.contact-email-add {
+  font-size: $text-md;
+  font-weight: $fw-medium;
+  color: var(--color-text);
+}
+
+
+.contact-copybtn {
+  @include btn-ghost(sm);
+  transition: $transition;
+
+  &.klar {
+    background-color: $green-light;
+    color: $green;
+    border-color: $green;
+  }
+}
+
+
+.divbot {
+  width: 100%;
+  height: 1px;
+  background-color: $blue-color;
+}
+
+
+.socialIcons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: $space-3;
+}
+
+.contact-icon-btn {
+  @include btn-secondary(sm);
+  text-decoration: none;
+  transition: $transition;
+}
+
+
+@include md {
+  .contact-email-line {
+    flex-wrap: nowrap;
+  }
+
+  .contact-email-add {
+    font-size: $text-lg;
+  }
+}

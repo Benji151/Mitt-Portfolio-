@@ -7,7 +7,7 @@ import { appendChildren, createElement } from "../utils/dom";
     const sektion = document.getElementById("contact-sektion") as HTMLFormElement;
     const inner = createElement("div","contact-inner");
     const lineText = createElement("p","contact-line-text","KONTAKT");
-    const heading= createElement("h2","contact-heading");
+    const heading= createElement("h2","contact-title");
     const divTop =createElement("div","contact-divtop");
 
     const emailContainer=createElement("div","contact-email-container");

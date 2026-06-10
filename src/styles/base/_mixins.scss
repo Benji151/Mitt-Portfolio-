@@ -66,8 +66,15 @@
    align-items: center;
    border-radius: $btn-radius;
    font-weight: $fw-semibold;
-   border: 1px solid $border-strong-color;
+   border: 2px solid $border-strong-color;
    letter-spacing: $btn-font-spacing;
+   cursor: pointer;
+   user-select: none;
+   transition:   background-color 0.25s ease,
+    border-color 0.25s ease,
+    color 0.25s ease,
+    transform 0.25s ease,
+    box-shadow 0.25s ease;
 
     @if $size == sm { 
        padding: $btn-pad-sm;
@@ -84,6 +91,13 @@
       &:active{
          transform: scale(0.96);
       }
+      &:hover{
+         transform: translateY(-2px);
+      }
+        &:focus-visible {
+         outline: none;
+        box-shadow: 0 0 0 4px rgba($blue-color, 0.2);
+       }
    }
 
  // Primary — white bg, dark text
@@ -91,9 +105,12 @@
    @include btn-base($size);
    background-color: $btn-primary-bg;
    color: $btn-primary-color;
+   box-shadow: $shadow-md;
    &:hover{
       background-color: $btn-primary-bg-hover;
       transform: translate(-1px);
+      box-shadow: $shadow-lg; 
+      color: $btn-secondary-color;
    }
  }
  // Secondary — outline white
@@ -117,8 +134,9 @@
    border-color: $btn-accent-bg;
    &:hover{
       background-color: darken($btn-accent-bg, 10%);
-      border-color: darken($btn-accent-color, 10%);
+      border-color: darken($btn-accent-bg, 10%);
       transform: translate(-1px);
+      box-shadow: $shadow-blue;
    }
   }
 
@@ -133,6 +151,7 @@
       background-color: $btn-accent-bg;
       color: $btn-ghost-bg-hover;
       border-color: $btn-ghost-bg-hover;
+      box-shadow: $shadow-lg;
    }
   }
 
