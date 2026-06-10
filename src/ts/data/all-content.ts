@@ -33,15 +33,15 @@ export const NAV_LINKS: NavLink[] = [
 export const TYPEWRITER_WORDS: string[] = [
   "Frontend-elev",
   "Nybörjare",
-  "Problem-solver",
-  " Byggare",
-  " Man lär sig något nytt varje dag",
+  "Problemlösare",
+  "Byggare",
+  "Man lär sig något nytt varje dag",
 ];
 
 export const SLIDINGSHOW_ITEMS: string[] = [
   "HTML 5",
   "CSS 3",
-  "Scss",
+  "SCSS",
   "JavaScript",
   "TypeScript",
   "Responsive design",
@@ -53,7 +53,7 @@ export const SLIDINGSHOW_ITEMS: string[] = [
 
 export const STATS: StatsItem[] = [
   { num: "7+", label: "månader av intensivt lärande" },
-  { num: " ∞", label: " av youtube videor" },
+  { num: "∞", label: "YouTube-videor" },
 ];
 
 export const SKILLS: SkillItem[] = [
@@ -71,7 +71,7 @@ export const SKILLS: SkillItem[] = [
 export const PROJECTS: ProjectItem[] = [
   {
     chips: [{ label: "html" }, { label: "css" }, { label: "javascript" }],
-    titel: "Crud-API",
+    titel: "CRUD-API",
     description:
       "I denna uppgift skapade jag ett API som tillhandahåller CRUD-operationer.",
     link: "https://github.com/Benji151/CRUD-API-.git",

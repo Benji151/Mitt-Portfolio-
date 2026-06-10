@@ -23,7 +23,7 @@ import { appendChildren, createElement } from "../utils/dom"
 
         const titel= createElement("div","project-titel",project.titel);
         const description= createElement("p","projects-description",project.description)
-        const link = createElement("a","project-link","Github");
+        const link = createElement("a","project-link","GitHub");
         (link as HTMLAnchorElement).href = project.link;
 
         appendChildren(body,[tagg,titel,description,link]);

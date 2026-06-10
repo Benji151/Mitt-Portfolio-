@@ -20,7 +20,7 @@ import { appendChildren, createElement } from "../utils/dom";
                 copyBtn.addEventListener("click",()=>{
                     navigator.clipboard.writeText(contact.email).catch
                     ((error ) => console.error(error));
-                    copyBtn.textContent= "kopierad";
+                    copyBtn.textContent= "KOPIERAD";
                     copyBtn.classList.add("klar");
                     setTimeout(()=>{
                         copyBtn.textContent= "KOPIERA ADRESS";

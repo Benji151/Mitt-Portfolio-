@@ -26,7 +26,7 @@ export const buildFooter = () => {
     { label: "Om mig", href: "#about" },
     { label: "Projekt", href: "#projects" },
     { label: "Kontakt", href: "#contact-sektion" },
-    { label: "Top", href: "#Hem" },
+    { label: "Hem", href: "#Hem" },
   ];
 
   for (const item of linkItems) {
