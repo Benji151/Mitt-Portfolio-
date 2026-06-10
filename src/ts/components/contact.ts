@@ -4,10 +4,10 @@ import { appendChildren, createElement } from "../utils/dom";
 
 
  export const buildContact= (contact:ContactItem)=>{
-    const sektion = document.getElementById("contact-sektion") as HTMLFormElement;
+     const sektion = document.getElementById("contact-sektion") as HTMLElement;
     const inner = createElement("div","contact-inner");
     const lineText = createElement("p","contact-line-text","KONTAKT");
-    const heading= createElement("h2","contact-title");
+     const heading= createElement("h2","contact-heading","Hör av dig");
     const divTop =createElement("div","contact-divtop");
 
     const emailContainer=createElement("div","contact-email-container");
@@ -15,15 +15,16 @@ import { appendChildren, createElement } from "../utils/dom";
             const emailLine=createElement("div","contact-email-line",);
                 const emailAdd=createElement("span","contact-email-add",contact.email);
 
-                const copyBtn = createElement("button","contact-copybtn","KOPIERA ADRESS")
+                const copyBtn = createElement<HTMLButtonElement>("button","contact-copybtn","KOPIERA ADRESS")
+                 copyBtn.type = "button";
                 copyBtn.addEventListener("click",()=>{
                     navigator.clipboard.writeText(contact.email).catch
                     ((error ) => console.error(error));
                     copyBtn.textContent= "kopierad";
                     copyBtn.classList.add("klar");
                     setTimeout(()=>{
-                         copyBtn.textContent= "kopierad";
-                    copyBtn.classList.add("klar");
+                        copyBtn.textContent= "KOPIERA ADRESS";
+                    copyBtn.classList.remove("klar");
                     },2000); });
 
 

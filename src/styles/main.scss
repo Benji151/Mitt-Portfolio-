@@ -1,15 +1,13 @@
+@use "./base/mixins" as *;
+@use "./base/reset" as *;
+@use "./base/variables" as *;
 
-   @use './base/mixins' as *;
-     @use './base/reset' as *;
-  @use './base/variables' as *;
-
-@use 'components/hero' as *;
-@use 'components/nav' as *;
-@use 'components/footer' as *;
-@use 'components/slideshow' as *;
-@use 'components/skills' as *;
-@use 'components/about' as *;
-@use 'components/projects' as *;
-@use 'components/contact' as *;
-
-
+@use "components/hero" as *;
+@use "components/nav" as *;
+@use "components/stats" as *;
+@use "components/footer" as *;
+@use "components/slideshow" as *;
+@use "components/skills" as *;
+@use "components/about" as *;
+@use "components/projects" as *;
+@use "components/contact" as *;

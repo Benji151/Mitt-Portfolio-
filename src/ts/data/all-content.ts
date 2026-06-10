@@ -59,13 +59,13 @@ export const STATS: StatsItem[] = [
 export const SKILLS: SkillItem[] = [
   { name: "HTML 5  ", procent: 80 },
   { name: "CSS 3  ", procent: 75 },
-  { name: "TypeScript", procent: 50 },
+  { name: "TypeScript", procent: 60 },
   { name: "Git och GitHub ", procent: 50 },
   { name: "Responsive design ", procent: 75 },
-  { name: "Backend ", procent: 20 },
+  { name: "Backend ", procent: 40 },
   { name: "Agilt arbetssätt ", procent: 70 },
   { name: "React ", procent: 60 },
-  { name: "Tailwind", procent: 50 },
+  { name: "Tailwind", procent: 60 },
 ];
 
 export const PROJECTS: ProjectItem[] = [

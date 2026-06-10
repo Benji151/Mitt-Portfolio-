@@ -6,7 +6,7 @@ export const buildAbout = (items: AboutMeItem[]) =>{
     const header = createElement ("div","about-header","Om mig");
       const name = createElement ("div","about-name","Benjamin Palmroth");
       const divider = createElement ("div","about-divider");
-      const bio = createElement ("p","about-bio", " jag är 23 år och började plugga för att utmana mig själv och lära mig nya saker. På fritiden meckar jag på bilar och är stort bilintresserad — det är också därför jag drömmer om att en dag jobba med digitala upplevelser för premium-bilmärken.")
+      const bio = createElement ("p","about-bio", " jag är 23 år och började plugga för att utmana mig själv och lära mig nya saker. På fritiden meckar jag på bilar och är stort bilintresserad. Jag har alltid gillat att bygga saker och se resultatet av mitt arbete, så frontendutveckling kändes som ett naturligt val för mig. Jag är en snabb lärande person som inte är rädd för att ta itu med nya utmaningar, och jag ser fram emot att fortsätta utvecklas inom detta område.");
         const right = createElement ("div","about-right");
           const role = createElement ("div","about-role","Student — söker LIA / praktik");
           appendChildren(right,[role])

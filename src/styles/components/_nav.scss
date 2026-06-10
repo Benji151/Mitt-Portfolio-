@@ -6,9 +6,9 @@
 #nav{
     @include felx-between;
     height: $nav-height;
-    background-color: var( --color-bg-section);
+    background: linear-gradient(110deg, #0f172a 0%, #12213f 55%, #1b2f56 100%);
     position: sticky;
-    border-bottom: 1px solid var(--color-border);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
     top: 0;
     z-index: $z-nav;
     transition: background-color 0.3s ease, border-color 0.3s ease; 
@@ -20,6 +20,8 @@
 .Nav-logo{
     display: flex;
     flex-direction: column;
+    color: $blue-light-color;
+    font-size: $text-lg;
 }
 
 .nav-links{
@@ -30,12 +32,12 @@
          li a{
             font-size: $text-base;
             font-weight: $fw-regular;
-            color: var(--color-text-muted);
+            color: $blue-light-color;
             transition: color 0.2s ease;
             &:hover{
-                color: var(--color-text);
+                color: $blue-muted-color;
             }
-             &.nav-cta { color: var(--color-accent); font-weight: $fw-medium; }
+             &.nav-cta { color: $blue-muted-color; font-weight: $fw-medium; }
          }
 }
  
